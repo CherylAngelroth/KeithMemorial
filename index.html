@@ -244,6 +244,150 @@
       html { scroll-behavior: auto; }
       *, *::before, *::after { transition-duration: .01ms !important; }
     }
+
+
+/* SERVICE ANNOUNCEMENT */
+.service-announcement {
+  max-width: 850px;
+  margin: 35px auto;
+  padding: 24px;
+  text-align: center;
+  background: #f0f2ed;
+  border: 1px solid #dce2d9;
+  border-radius: 12px;
+}
+
+.announcement-title {
+  font-family: Georgia, serif;
+  font-size: 1.6rem;
+  margin: 0 0 8px;
+  color: #263b4a;
+}
+
+.announcement-dates {
+  font-weight: 600;
+  color: #40576a;
+}
+
+.service-link {
+  display: inline-block;
+  margin-top: 8px;
+  padding: 10px 20px;
+  background: #263f55;
+  color: white;
+  text-decoration: none;
+  border-radius: 6px;
+}
+
+.service-link:hover {
+  background: #405e75;
+}
+
+/* SERVICE DETAILS SECTION */
+.service-section {
+  max-width: 1100px;
+  margin: 50px auto;
+  padding: 20px;
+  scroll-margin-top: 25px;
+}
+
+.service-section h2 {
+  text-align: center;
+  font-family: Georgia, serif;
+  font-size: 2rem;
+  color: #263b4a;
+}
+
+.service-intro {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+/* EVENT CARDS */
+.service-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.service-card {
+  overflow: hidden;
+  background: #fff;
+  border: 1px solid #e2e4df;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px rgba(0,0,0,0.06);
+}
+
+.service-image {
+  display: block;
+  width: 100%;
+  height: 210px;
+  object-fit: cover;
+}
+
+.service-card-content {
+  padding: 22px;
+}
+
+.service-card h3 {
+  font-family: Georgia, serif;
+  font-size: 1.35rem;
+  color: #263b4a;
+  margin-top: 0;
+}
+
+.service-date {
+  font-weight: 600;
+  color: #526777;
+}
+
+.service-venue {
+  margin-top: 22px;
+  line-height: 1.6;
+}
+
+.service-card a {
+  color: #365c78;
+  text-decoration: underline;
+}
+
+.burial-card {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+
+.burial-card .service-image {
+  height: 100%;
+  min-height: 230px;
+}
+
+/* MOBILE LAYOUT */
+@media (max-width: 650px) {
+  .service-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .burial-card {
+    grid-column: auto;
+    display: block;
+  }
+
+  .burial-card .service-image {
+    height: 210px;
+    min-height: 0;
+  }
+
+  .service-section {
+    padding: 12px;
+  }
+
+  .service-section h2 {
+    font-size: 1.65rem;
+  }
+}
+
+
   </style>
 </head>
 <body>
@@ -267,6 +411,115 @@
       <p>Thank you for being part of remembering him.</p>
     </div>
 
+
+<!-- SERVICE ANNOUNCEMENT -->
+<div class="service-announcement">
+  <p class="announcement-title">Celebrating Keith's Life</p>
+  <p>
+    Join us as we remember and celebrate Keith.
+  </p>
+  <p class="announcement-dates">
+    December 30, 2026 &nbsp;·&nbsp; January 5, 2027
+  </p>
+  <a href="#service-details" class="service-link">
+    View Service Details ↓
+  </a>
+</div>
+
+<!-- SERVICE DETAILS -->
+<section id="service-details" class="service-section">
+
+  <h2>Service &amp; Celebration Details</h2>
+  <p class="service-intro">
+    We hope you can join us in remembering and celebrating Keith.
+  </p>
+
+  <div class="service-grid">
+
+    <!-- VISITATION AND MEMORIAL -->
+    <article class="service-card">
+      <img
+        src="images/visitation.jpg"
+        alt="Peaceful funeral chapel"
+        class="service-image"
+      >
+      <div class="service-card-content">
+        <h3>Visitation &amp; Memorial Service</h3>
+        <p class="service-date">Wednesday, December 30, 2026</p>
+
+        <p><strong>2:00–4:00 PM</strong><br>
+        Visitation</p>
+
+        <p><strong>4:00 PM</strong><br>
+        Memorial Service</p>
+
+        <p class="service-venue">
+          <strong>Peace of Mind Funeral Home</strong><br>
+          <a href="https://www.google.com/maps/search/?api=1&query=5325+W+Greenfield+Ave+West+Milwaukee+WI"
+             target="_blank" rel="noopener">
+            5325 W Greenfield Ave<br>
+            West Milwaukee, WI
+          </a>
+        </p>
+      </div>
+    </article>
+
+    <!-- CELEBRATION OF LIFE -->
+    <article class="service-card">
+      <img
+        src="images/celebration.jpg"
+        alt="A warm gathering celebrating someone's life"
+        class="service-image"
+      >
+      <div class="service-card-content">
+        <h3>Celebration of Life</h3>
+        <p class="service-date">Wednesday, December 30, 2026</p>
+
+        <p><strong>5:00–8:00 PM</strong></p>
+
+        <p>
+          Join us afterward for food, karaoke,
+          and an evening of celebrating Keith's life.
+        </p>
+
+        <p class="service-venue">
+          <strong>Burnsie's Bar & Grill</strong><br>
+          <a href="https://burnsiesbar.com/"
+             target="_blank" rel="noopener">
+          9646 West Greenfield Avenue<br>
+          West Allis, WI 53214</a>
+        </p>
+      </div>
+    </article>
+
+    <!-- BURIAL -->
+    <article class="service-card burial-card">
+      <img
+        src="images/burial.jpg"
+        alt="Peaceful veterans cemetery grounds"
+        class="service-image"
+      >
+      <div class="service-card-content">
+        <h3>Burial</h3>
+        <p class="service-date">Tuesday, January 5, 2027</p>
+
+        <p><strong>1:00 PM</strong></p>
+
+        <p class="service-venue">
+          <strong>Central Wisconsin Veterans Cemetery</strong><br>
+          <a href="https://dva.wi.gov/services/state-veterans-cemeteries/central-wvmc/"
+             target="_blank" rel="noopener">
+            N2666 County Road QQ <br>
+            King, WI 54946
+          </a>
+        </p>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+
    <!-- INSERT OBITUARY HTML HERE -->
    <!-- OBITUARY SECTION -->
 <section class="obituary-card" aria-labelledby="obituary-heading">
@@ -278,13 +531,16 @@
            Use a separate <p> for each paragraph. -->
 
       <p>Keith Alan Angelroth, 77, of Milwaukee and Sparta, Wisconsin, died of natural causes on Sunday, December 20, 2026.
-He was born in Milwaukee, Wisconsin to Charles and Ruth, and attended Gulf and Washington High Schools before joining the US Navy. He later went to work for the US Postal Service and enlisted in the US Army Reserves, where he rose to the rank of drill sergeant following completion of his Naval service.</p>
+He was born in Milwaukee, Wisconsin to Charles and Ruth, and attended Gulf and Washington High Schools in New Port Richey, Florida and Milwaukee, WI before joining the US Navy during the Vietnam War. He later went to work for the US Postal Service and enlisted in the US Army Reserves, where he spent the largest portion of his working years, rising to the rank of drill sergeant following completion of his Naval service.</p>
 
-<p>Keith was preceded in death by Cindy, his wife of 43 years, his sister Carol, and cat Radar. He is survived by daughters Michelle Angelroth Natarajan and Cheryl Angelroth.</p>
+<p>During his many years in Milwaukee, Keith raised two daughters, won countless pool trophies, and donated more pints of blood than anyone would expect. He worked hard, played by the rules, and always had a groaner of a joke, or a tune to whistle or sing. He enjoyed fishing, hunting, playing catch with his daughters, and camping with his family.  After his girls left the nest, Keith and his wife, Cindy, moved out to Sparta, WI, where they had proudly built a home on 18 acres, and made countless friends singing karaoke and playing golf.</p>
 
-<p>A visitation will be held at Peace of Mind funeral home at (5325 W Greenfield Ave, West Milwaukee, WI) on December 30th from 2-4pm with a memorial service to follow, at 4pm. Burial will be at the Central Wisconsin veterans cemetery in King, WI on January 5th at 1:00pm.</p>
+<p>Keith's last few years brought him closer to his daughters. He spent a few years in Menomonee Falls, where he made yet more friends with his charm, his love of singing and chatting with everyone, and his famous mustache. </p>
 
-      <!-- Add additional paragraphs as needed. -->
+<p>Keith was preceded in death by Cindy, his wife of 43 years, his sister Carol, and cat Radar. He is survived by daughters Michelle (Krishna) Angelroth Natarajan and Cheryl (Michal) Angelroth, sister, Kathy Anderson, grandchildren Asher and Galit, loving cousins and countless friends.</p>
+
+
+      
     </div>
   </div>
 </section>
